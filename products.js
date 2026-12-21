@@ -1,0 +1,14 @@
+const products = [
+{id:1,name:"Velvet Caramel Latte",category:"Coffee",price:189,tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",desc:"Silky espresso, mellow milk and a ribbon of house caramel."},
+{id:2,name:"Midnight Cold Brew",category:"Coffee",price:169,tag:"SLOW SIPPED",image:"https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85",desc:"A smooth, slow-steeped coffee with deep chocolate notes."},
+{id:3,name:"Vanilla Cloud Cappuccino",category:"Coffee",price:179,tag:"A LITTLE CLOUD",image:"https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85",desc:"A classic cappuccino with a soft touch of vanilla."},
+{id:4,name:"Strawberry Cloud Matcha",category:"Matcha",price:219,tag:"LOVED BY YOU",image:"https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=900&q=85",desc:"Earthy Japanese matcha meets sweet strawberry cream."},
+{id:5,name:"Classic Japanese Matcha",category:"Matcha",price:199,tag:"THE CLASSIC",image:"https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=900&q=85",desc:"Bright, gently grassy matcha whisked until beautifully smooth."},
+{id:6,name:"Vanilla Oat Matcha",category:"Matcha",price:229,tag:"PLANT BASED",image:"https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85",desc:"Creamy oat milk, fragrant vanilla and vibrant matcha."},
+{id:7,name:"Blueberry Hibiscus Tea",category:"Tea",price:159,tag:"FLORAL NOTES",image:"https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85",desc:"A bright floral infusion with a juicy blueberry finish."},
+{id:8,name:"Peach Jasmine Iced Tea",category:"Tea",price:149,tag:"FRESH FAVOURITE",image:"https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",desc:"Delicate jasmine tea with a sunny peach twist."},
+{id:9,name:"Rose Lychee Tea",category:"Tea",price:169,tag:"SOFT & FRUITY",image:"https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85",desc:"A fragrant blend of rose, lychee and refreshing tea."},
+{id:10,name:"Strawberry Lemon Fizz",category:"Refreshers",price:149,tag:"SUNSHINE IN A SIP",image:"https://creative-culinary.com/wp-content/uploads/strawberry-lemonade-fizz-3.jpg",desc:"Fresh strawberry, citrus, sparkle."},
+{id:11,name:"Mango Passion Cooler",category:"Refreshers",price:169,tag:"SUNSHINE IN A CUP",image:"https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=900&q=85",desc:"Tropical mango and passion fruit, bright and juicy."},
+{id:12,name:"Citrus Mint Splash",category:"Refreshers",price:139,tag:"EXTRA REFRESHING",image:"https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",desc:"A lively citrus blend with a cool mint finish."}
+];

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIP THEORY — Every sip has a story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">A little ritual, delivered to your door. <span>Free delivery on orders above ₹499</span></div>
+  <header class="header">
+    <a class="logo" href="#">SIP <i>THEORY</i><small>THE ART OF A GOOD SIP</small></a>
+    <nav id="nav"><a href="#shop">Shop all</a><a href="#story">Our story</a><a href="#custom">Make it yours</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">♡ <sup id="wishCount">0</sup></button>
+      <button class="bag-btn" id="cartBtn">Bag <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">A NEW KIND OF DAILY RITUAL</p><h1>Make room for<br><em>something lovely.</em></h1><p class="hero-desc">Thoughtfully crafted drinks for slow mornings, little breaks and everything in between.</p><a class="primary-btn" href="#shop">Explore the collection <span>↗</span></a><div class="hero-note"><span>✳</span> Made with intention. Served with feeling.</div></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1200&q=90" alt="Iced coffee in a glass"><div class="image-label">YOUR DAILY<br><i>little luxury</i></div></div>
+    </section>
+    <section class="ticker"><span>GOOD TASTE IS A FEELING</span><b>✳</b><span>FIND YOUR EVERYDAY FAVOURITE</span><b>✳</b><span>GOOD TASTE IS A FEELING</span></section>
+    <section class="shop section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE SIP EDIT</p><h2>Find your <em>favourite.</em></h2></div><p>From slow-sipped classics to bright little pick-me-ups, there's a sip for every mood.</p></div>
+      <div class="shop-tools"><div class="filters" id="filters"><button class="filter active" data-category="All">All drinks</button><button class="filter" data-category="Coffee">Coffee</button><button class="filter" data-category="Matcha">Matcha</button><button class="filter" data-category="Tea">Tea</button><button class="filter" data-category="Refreshers">Refreshers</button></div><select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <section class="custom section" id="custom">
+      <div class="custom-image"><img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=1200&q=90" alt="Matcha drink"></div>
+      <div class="custom-copy"><p class="eyebrow">YOUR CUP, YOUR RULES</p><h2>A little twist.<br><em>A lot of you.</em></h2><p>Choose your base, milk and sweetness. Build a drink that feels like yours.</p>
+        <div class="builder"><label>Choose your base<select id="base"><option>Cold brew</option><option>Matcha</option><option>Black tea</option><option>Espresso</option></select></label><label>Choose your milk<select id="milk"><option>Oat milk</option><option>Whole milk</option><option>Almond milk</option><option>No milk</option></select></label><label>Sweetness<select id="sweet"><option>Lightly sweet</option><option>Regular</option><option>Not sweet</option><option>Extra sweet</option></select></label><button class="primary-btn" id="addCustom">Add your creation · ₹199</button></div>
+      </div>
+    </section>
+    <section class="story section" id="story"><p class="eyebrow">A NOTE FROM US</p><h2>Not just a drink.<br><em>A moment to yourself.</em></h2><p>We believe the little things deserve a little more love. SIP THEORY is a celebration of thoughtful ingredients, curious flavours and everyday rituals worth looking forward to.</p><a href="#shop" class="text-link">Get to know your next favourite ↗</a></section>
+    <section class="newsletter"><div><p class="eyebrow">A GOOD THING IN YOUR INBOX</p><h2>Letters worth <em>sipping on.</em></h2></div><form id="newsletterForm"><input type="email" placeholder="Your email address" required><button>Join us ↗</button></form><small id="newsletterMsg">Little updates, new flavours and occasional treats. No noise.</small></section>
+  </main>
+  <footer><a class="logo" href="#">SIP <i>THEORY</i><small>THE ART OF A GOOD SIP</small></a><p>Every sip has a story.</p><span>©2026 SIP THEORY. MADE FOR YOUR MOMENTS BY MADHU.</span></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><div><p class="eyebrow">YOUR LITTLE COLLECTION</p><h3>Your bag <span id="drawerCount">(0)</span></h3></div><button class="close" data-close>×</button></div><div id="cartItems" class="drawer-content"></div><div class="cart-bottom" id="cartBottom"><div class="coupon"><input id="couponInput" placeholder="Promo code"><button id="applyCoupon">Apply</button></div><small id="couponMsg">Try SIP10 for 10% off.</small><div class="totals"><p>Subtotal <b id="subtotal">₹0</b></p><p>Discount <b id="discount">₹0</b></p><p class="total">Total <b id="total">₹0</b></p></div><button class="primary-btn full" id="checkoutBtn">Continue to checkout ↗</button><small>Shipping calculated at checkout.</small></div></aside>
+  <aside class="drawer" id="wishDrawer"><div class="drawer-head"><div><p class="eyebrow">SAVED FOR LATER</p><h3>Your wishlist</h3></div><button class="close" data-close>×</button></div><div id="wishItems" class="drawer-content"></div></aside>
+
+  <section class="modal product-modal" id="productModal"><button class="close modal-close" data-close>×</button><div class="product-modal-content"><img id="modalImage" src="" alt="Selected drink"><div class="modal-info"><p class="eyebrow" id="modalCategory"></p><h2 id="modalName"></h2><p id="modalDescription"></p><h3 id="modalPrice"></h3><label for="drinkSize">Choose size</label><select id="drinkSize"><option value="0">Regular</option><option value="30">Large (+₹30)</option></select><label for="drinkQuantity">Quantity</label><input type="number" id="drinkQuantity" value="1" min="1" max="10"><button class="primary-btn full" id="modalAddToCart">Add to bag</button></div></div></section>
+
+  <section class="modal checkout-modal" id="checkoutModal"><button class="close modal-close" data-close>×</button><div id="checkoutContent"><p class="eyebrow">ALMOST YOURS</p><h2>Make it <em>official.</em></h2><form id="checkoutForm" class="checkout-form"><div class="form-row"><label>Full name<input name="name" required placeholder="Your name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label></div><label>Delivery address<textarea name="address" required placeholder="House number, street, area..." rows="3"></textarea></label><div class="form-row"><label>City<input name="city" required placeholder="City"></label><label>PIN code<input name="pin" pattern="[0-9]{6}" required placeholder="6-digit PIN"></label></div><div class="payment-note"><b>Demo checkout</b><span>Payment is simulated for this frontend prototype. No money will be charged.</span></div><button class="primary-btn full" type="submit">Place demo order · <span id="checkoutTotal">₹0</span></button></form></div><div id="successContent" class="success-content" hidden><div class="success-mark">✓</div><p class="eyebrow">ORDER CONFIRMED</p><h2>Your sip is <em>on its way.</em></h2><p id="orderMessage"></p><button class="primary-btn" id="continueShopping">Back to the good stuff</button></div></section>
+  <div class="toast" id="toast"></div>
+  <script src="js/products.js"></script><script src="js/main.js"></script>
+</body></html>
