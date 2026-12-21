@@ -51,7 +51,9 @@ SIP-THEORY/
 
 ## 🌐 Live Demo
 
-**[Explore SIP THEORY](https://Madhunishacs.github.io/SIP-THEORY/)**
+**[Explore SIP THEORY]
+
+(https://madhunishacs.github.io/SIP_THEORY-/)**
 
 ## 👩‍💻 Created By
 
